@@ -27,7 +27,7 @@ The notebook uses [`data/02_MGB_only_modules_sub.nwb`](data/02_MGB_only_modules_
 
 ## Useful links
 
-- [Interactive IBL Data Explorer](https://viz.internationalbrainlab.org/app?spikesorting=ss_2024-05-06), search for session ID `4b00df29-3769-43be-bb40-128b1cba6d35` to see the experiment and recordings.
+- [Interactive IBL Data Explorer](https://viz.internationalbrainlab.org/app?spikesorting=ss_2024-05-06), search for session ID `eid:4b00df29-3769-43be-bb40-128b1cba6d35` (you can copy paste this into the search field) to see the experiment and recordings.
 - [IBL data and resources](https://iblcore.org/resources/data/).
 -  [DANDI archive](https://dandiarchive.org/dandiset/000409/0.260309.1324/files?location=sub-CSHL052&page=1)
 
